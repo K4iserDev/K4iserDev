@@ -22,8 +22,8 @@ I build **AI solutions and automations** — from data pipelines and ML models t
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch,fastapi,opencv&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,linux,mysql,mongodb,git&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,mysql,mongodb,git&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" />
 </p>
 
 <p align="center">
